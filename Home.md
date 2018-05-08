@@ -15,7 +15,7 @@ Welcome to the MavlinkToPassthru wiki
 
     This firmware converts APM or PX4 Mavlink telemetry to FrSky SPort passthrough telemetry, 
     and is designed to run based on Teensy 3.2, or STM32 with some small mods and a signal 
-    inverter
+    inverter.
 
     For now the Teensy 3.2 is prefered to the STM32 because of it's small size. It fits snugly 
     into the  Orange LRS UHF RX/TX enclosure in the back bay of the Taranis, and requires no 
