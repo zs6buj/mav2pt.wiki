@@ -42,9 +42,9 @@ Welcome to the MavlinkToPassthru wiki
 
     1) SPort S --> TX1 Pin 1    Serial1) or Pin 8 (Serial3) - see #define frSerial below
     2) Mavlink <-- RX2 Pin 9
-    3) Mavlink --> TX2Pin 10    Needed only for Parameter_Request_Read to get battery capacity parameters from Mavlink, 
-                                or if data streams must be enabled (when SR0 paramter not set in APM). 
-                                When in doubt, connect it
+    3) Mavlink --> TX2Pin 10    Needed only for Parameter_Request_Read to get battery capacity
+                                parameters from Mavlink,  or if data streams must be enabled 
+                                (when SR0 parameter not set in APM). When in doubt, connect it.
     4) Vcc 3.3V !
     5) GND
 
