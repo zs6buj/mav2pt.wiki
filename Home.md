@@ -13,7 +13,7 @@ Welcome to the MavlinkToPassthru wiki
 
     *****************************************************************************
 
-     Whereas the Orange (and some other) UHF Long Range RC and telemetry radio systems deliver 
+    Whereas the Orange (and some other) UHF Long Range RC and telemetry radio systems deliver 
     19.2kb/s two-way Mavlink link, the FrSky Taranis and Horus hand-held RC controllers expect
     to receive FrSky S.Port protocol telemetry for display on their screen.  While excellent 
     firmware is available to convert Mavlink to the native S.Port protocol, the author is 
