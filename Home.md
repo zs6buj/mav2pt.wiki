@@ -1,7 +1,5 @@
 Welcome to the MavlinkToPassthru wiki
-
-
-  BETA v0.24
+ BETA v0.26
  
     This program is free software. You may redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -36,9 +34,8 @@ Welcome to the MavlinkToPassthru wiki
     https://github.com/yaapu/FrskyTelemetryScript 
     
     This firmware converts APM or PX4 Mavlink telemetry to FrSky SPort passthrough telemetry, 
-    and is designed to run on a Teensy 3.2, or cheap STM32F103 (with some small mods and a 
-    signal inverter). The Mavlink procol telemetry can still be fed on to Mission Planner or 
-    other GCSs.
+    and is designed to run on a Teensy 3.2, or cheap STM32F103 (with some small mods and a signal 
+    inverter). The Mavlink procol telemetry can still be fed on to Mission Planner or other GCSs.
 
     For now the Teensy 3.2 is prefered to the STM32 because of it's small size. It fits snugly 
     into the Orange LRS UHF RX/TX enclosure in the back bay of the Taranis, and requires no 
@@ -51,7 +48,7 @@ Welcome to the MavlinkToPassthru wiki
     It could possibly also convert Mavlink from Pixhawk/PX4 Pro for display on the Taranis. 
     Work in progress.
 
-    Select the target mpu by un-commenting either //#define Target_Teensy3x 
-    or //#define Target_STM32
+    Un-comment the #define Bluetooth_Port_Enabled line to channel Mavlink in and out of Serial3
+    This is ignored on the STM32F103C since there are too few serial ports available
 
-    
+    Select the target mpu by un-commenting either //#define Target_Teensy3x or //#define Target_STM32
