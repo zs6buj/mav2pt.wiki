@@ -1,5 +1,5 @@
 Welcome to the MavlinkToPassthru wiki
- BETA v0.26
+ BETA v0.28
  
     This program is free software. You may redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -45,8 +45,9 @@ Welcome to the MavlinkToPassthru wiki
     Taranis X9D Plus to provide Frsky Passthrough compatible telemety to yaapu's outstanding 
     LUA script.
     
-    It could possibly also convert Mavlink from Pixhawk/PX4 Pro for display on the Taranis. 
-    Work in progress.
+    From v0.29 this firmware will also work with a FrSky receiver on the aircraft (say from a 
+    Pixhawk running PX4 Pro firmware) to convert Mavlink to passthrough telemetry for display 
+    on the Taranis. Uncomment the //#define Emulation_Enabled
 
     Un-comment the #define Bluetooth_Port_Enabled line to channel Mavlink in and out of Serial3
     This is ignored on the STM32F103C since there are too few serial ports available
