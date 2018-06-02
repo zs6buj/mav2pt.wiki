@@ -1,5 +1,5 @@
 Welcome to the MavlinkToPassthru wiki
- BETA v0.28
+ BETA v0.29
  
     This program is free software. You may redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
