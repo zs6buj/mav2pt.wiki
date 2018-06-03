@@ -49,7 +49,7 @@ Welcome to the MavlinkToPassthru wiki
     Pixhawk running PX4 Pro firmware) to convert Mavlink to passthrough telemetry for display 
     on the Taranis. Uncomment the //#define Emulation_Enabled
 
-    Un-comment the #define Bluetooth_Port_Enabled line to channel Mavlink in and out of Serial3
+    Un-comment the #define Aux_Port_Enabled line to channel Mavlink in and out of Serial3
     This is ignored on the STM32F103C since there are too few serial ports available
 
     Select the target mpu by un-commenting either //#define Target_Teensy3x or //#define Target_STM32
