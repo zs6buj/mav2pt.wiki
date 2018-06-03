@@ -1,1 +1,7 @@
-![Back Bay of the Taranis]([img]https://i.imgur.com/Gku58Gn.jpg[/img])
+[Taranis Back Bay](https://imgur.com/Gku58Gn)
+
+[Taranis Display](https://imgur.com/zcJDY52)
+
+[Ground side with Orange 1W and HC-06 BlueTooth](https://imgur.com/s2gpsQR)
+
+[Air side with FrSky XSR receiver and Pixhawk](https://imgur.com/nR7jbpP)
