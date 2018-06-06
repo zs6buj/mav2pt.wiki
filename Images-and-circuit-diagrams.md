@@ -2,6 +2,6 @@
 
 [Taranis Display](https://imgur.com/zcJDY52)
 
-[Ground side with Orange 1W and HC-06 BlueTooth](https://imgur.com/s2gpsQR)
+[Ground side with Orange 1W and HC-06 BlueTooth](https://imgur.com/G8jWtku)
 
 [Air side with FrSky XSR receiver and Pixhawk](https://imgur.com/nR7jbpP)
