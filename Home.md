@@ -1,5 +1,5 @@
-Welcome to the MavlinkToPassthru wiki
-    RELEASED v1.00 - 2018-07-05
+# Welcome to the MavlinkToPassthru wiki
+      RELEASED v1.00 - 2018-07-05
  
     This program is free software. You may redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -42,15 +42,3 @@ Welcome to the MavlinkToPassthru wiki
     For now the Teensy 3.2 is prefered to the STM32 because of it's small size. It fits snugly 
     into the Orange LRS UHF RX/TX enclosure in the back bay of the Taranis, and requires no 
     external inverter.
-
-   FrSky telemetry is unlike regular telemetry. It evolved from a simple system to poll sensors 
-   on a 'plane, and as the number of sensors grew over time so too did the temetry requirements.
-   Synchromous sensor polling is central to the telemetry, and timing is critical.
-
-   On the other hand, most flight control computers manage internal and external sensors so 
-   that the polling is handled internally. Telemetry is organised into meaningful records or 
-   frames and sent asynchronously (whenever you like).
-
-   Originally written for use with ULRS UHF, which delivers Mavlink to the back bay of the 
-   Taranis X9D Plus to provide Frsky Passthrough compatible telemetry to yaapu's outstanding 
-   LUA script.
