@@ -1,5 +1,5 @@
 Welcome to the MavlinkToPassthru wiki
- BETA 
+    RELEASED v1.00 - 2018-07-05
  
     This program is free software. You may redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -18,9 +18,11 @@ Welcome to the MavlinkToPassthru wiki
     Acknowledgements and thanks to Craft and Theory (http://www.craftandtheoryllc.com/) for
     the Mavlink / Frsky Passthrough protocol
 
-    Thank you to yaapu for advice on working with his excellent LUA scrip
+    Thank you to yaapu for advice and testing, and his excellent LUA scrip
 
     Thank you florent for advice on working with my FlightDeck
+
+    Thank you athertop for advice and extensive testing
 
     *****************************************************************************
 
@@ -30,7 +32,7 @@ Welcome to the MavlinkToPassthru wiki
     firmware is available to convert Mavlink to the native S.Port protocol, the author is 
     unaware of a suitable solution to convert to the Passthrough protocol. 
 
-    Recently some excellent Lua scripts for Taris displays, like this one by yaapu 
+    Recently some excellent Lua scripts for Taranis displays, like this one by yaapu 
     https://github.com/yaapu/FrskyTelemetryScript 
     
     This firmware converts APM or PX4 Mavlink telemetry to FrSky SPort passthrough telemetry, 
@@ -40,16 +42,15 @@ Welcome to the MavlinkToPassthru wiki
     For now the Teensy 3.2 is prefered to the STM32 because of it's small size. It fits snugly 
     into the Orange LRS UHF RX/TX enclosure in the back bay of the Taranis, and requires no 
     external inverter.
-    
-    Originally written for use with ULRS UHF, which delivers Mavlink to the back bay of the 
-    Taranis X9D Plus to provide Frsky Passthrough compatible telemety to yaapu's outstanding 
-    LUA script.
-    
-    From v0.29 this firmware will also work with a FrSky receiver on the aircraft (say from a 
-    Pixhawk running PX4 Pro firmware) to convert Mavlink to passthrough telemetry for display 
-    on the Taranis. Uncomment the //#define Emulation_Enabled
 
-    Un-comment the #define Aux_Port_Enabled line to channel Mavlink in and out of Serial3
-    This is ignored on the STM32F103C since there are too few serial ports available
+   FrSky telemetry is unlike regular telemetry. It evolved from a simple system to poll sensors 
+   on a 'plane, and as the number of sensors grew over time so too did the temetry requirements.
+   Synchromous sensor polling is central to the telemetry, and timing is critical.
 
-    Select the target mpu by un-commenting either //#define Target_Teensy3x or //#define Target_STM32
+   On the other hand, most flight control computers manage internal and external sensors so 
+   that the polling is handled internally. Telemetry is organised into meaningful records or 
+   frames and sent asynchronously (whenever you like).
+
+   Originally written for use with ULRS UHF, which delivers Mavlink to the back bay of the 
+   Taranis X9D Plus to provide Frsky Passthrough compatible telemetry to yaapu's outstanding 
+   LUA script.
