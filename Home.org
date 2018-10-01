@@ -1,5 +1,5 @@
 # Welcome to the MavlinkToPassthru wiki
-    RELEASED v1.00 - 2018-07-05
+    RELEASED v1.0.7 - 2018-10-01 - Supports Mavlink 2 (and 1)
  
     This program is free software. You may redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
