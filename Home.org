@@ -84,9 +84,9 @@
    Un-comment this line      #define Relay_Mode    like this
 
    *The dreaded "Telemetry Lost" enunciation!*
-   The popular LUA telemetry scripts use RSSI to determine that a telemetry connection has been successful between 
-   the 'craft and the Taranis/Horus. Be sure to set-up RSSI properly before testing the system, or un-comment  #define 
-   Frs_Dummy_rssi temporarily while testing.
+   The popular LUA telemetry scripts use RSSI to determine that a telemetry connection has been successfully established 
+   between the 'craft and the Taranis/Horus. Be sure to set-up RSSI properly before testing the system, or un-comment  
+   #define Frs_Dummy_rssi temporarily while testing.
 
    Select the target mpu by un-commenting either //#define Target_Teensy3x or //#define Target_STM32
 
