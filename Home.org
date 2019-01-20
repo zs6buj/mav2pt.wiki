@@ -55,7 +55,7 @@
    Taranis X9D Plus to provide Frsky Passthrough compatible telemetry to yaapu's outstanding 
    LUA script.
 
-   The converter can work in one of three modes: Ground_Mode, Air_Mode or Relay_Mode
+   The converter can work in *one of three modes*: Ground_Mode, Air_Mode or Relay_Mode
 
    Ground_Mode
    In ground mode, the Teensy is located in the back of the Taranis. Since there is no FrSky receiver to 
@@ -91,7 +91,7 @@
 
    Select the target mpu by un-commenting either #define Target_Teensy3x or #define Target_STM32
 
-   Battery capacities in mAh may be provided to the LUA scripts in one of three ways:
+   *Battery capacities* in mAh may be provided to the LUA scripts in one of three ways:
 1. Requested from the flight controller via Mavlink. An outgoing Mavlink connection via the Orange trx to the flight 
    controller is briefly necessary, potentially tying-up the trx serial pins and preventing a Bluetooth or other module 
    using them. Un-comment this line only: #define Battery_mAh_Source  1
