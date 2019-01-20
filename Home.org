@@ -83,7 +83,7 @@
    box to the Taranis.  To enable Relay_Mode :
    Un-comment this line      #define Relay_Mode    like this
 
-   *The dreaded "Telemtry Lost" enunciation!*
+   *The dreaded "Telemetry Lost" enunciation!*
    The popular LUA telemetry scripts use RSSI to determine that a telemetry connection has been successful between 
    the 'craft and the Taranis/Horus. Be sure to set-up RSSI properly before testing the system, or un-comment  #define 
    Frs_Dummy_rssi temporarily while testing.
