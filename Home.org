@@ -100,5 +100,5 @@
    for each model. Un-comment this line only: #define 
    Battery__Source 3 
 
-   Un-comment #define QLRS if you use QLRS telemetry, as rssi is delivered in rc_channels_raw (#35) rather than 
+   Un-comment #define QLRS only if you use QLRS telemetry, as rssi is delivered in rc_channels_raw (#35) rather than 
    rc_channels (#65)
