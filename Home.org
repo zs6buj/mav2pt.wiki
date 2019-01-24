@@ -93,8 +93,8 @@
 
    *Battery capacities* in mAh may be provided to the LUA scripts in one of three ways:
    1. Requested from the flight controller via Mavlink. An outgoing Mavlink connection via the Orange trx to the flight 
-   controller is briefly necessary, potentially tying-up the trx serial pins and preventing a Bluetooth or other module 
-   using them. Un-comment this line only: #define Battery_mAh_Source  1
+      controller is briefly necessary, potentially tying-up the trx serial pins and preventing a Bluetooth or other module 
+      using them. Un-comment this line only: #define Battery_mAh_Source  1
    2. Defined within this firmware. Un-comment this line only: #define Battery_mAh_Source  2
    3. Default - Recommended: The yaapu LUA scripts allow battery capacities to be entered via a setup screen independently 
    for each model. Un-comment this line only: #define 
