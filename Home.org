@@ -91,6 +91,9 @@
 
    Select the target mpu by un-commenting either #define Target_Teensy3x or #define Target_STM32
 
+   Un-comment #define QLRS if you use QLRS telemetry, as rssi is delivered in rc_channels_raw (#35) rather than 
+   rc_channels (#65)
+
    *Battery capacities* in mAh may be provided to the LUA scripts in one of three ways:
 1. Requested from the flight controller via Mavlink. An outgoing Mavlink connection via the Orange trx to the flight 
    controller is briefly necessary, potentially tying-up the trx serial pins and preventing a Bluetooth or other module 
