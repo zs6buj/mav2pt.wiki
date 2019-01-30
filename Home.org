@@ -74,7 +74,7 @@
    Consider the situation where an air-side LRS UHF transceiver (trx) (like the Orange), 
    communicates with a matching ground-side UHF trx located in a "relay" box using Mavlink 
    telemetry. The UHF trx in the relay box feeds Mavlink telemetry into our passthru converter, and 
-   the converter feeds FrSky passthru telemetry into the FrSky receiver (like an XSR), also 
+   the converter feeds FrSky passthru telemetry into a FrSky receiver (like an XSR), also 
    located in the relay box. The XSR receiver (actually a transceiver - trx) then communicates on 
    the public 2.4GHz band with the Taranis on the ground. In this situation the converter need not 
    emulate sensor polling, as the FrSky receiver will provide it. However, the converter must 
