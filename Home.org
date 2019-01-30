@@ -80,7 +80,7 @@
    emulate sensor polling, as the FrSky receiver will provide it. However, the converter must 
    determine the true rssi of the air link and forward it, as the rssi forwarded by the FrSky 
    receiver in the relay box will incorrectly be that of the short terrestrial link from the relay
-   box to the Taranis.  See "The Importance of RSSI" in the right-hand panel. To enable Relay_Mode :
+   box to the Taranis.  See "Importance of RSSI" in the right-hand panel. To enable Relay_Mode :
    Un-comment this line      #define Relay_Mode    like this
 
    *The dreaded "Telemetry Lost" enunciation!*
