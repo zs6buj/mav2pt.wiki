@@ -45,7 +45,7 @@
 
     The performance of the converter on the ESP32 platform is superior to that of the other boards.
     However, the Teensy is much smaller and fits neatly into the back bay of a Taranis or Horus
-    transmitter. The STM32F103C boards are the more affordable, but require expernal inverters/
+    transmitter. The STM32F103C boards are the more affordable, but require external inverters/
     converters for single wire S.Port connection.
 
     The PLUS version adds additional sensor IDs to Mavlink Passthru protocol DIY range
