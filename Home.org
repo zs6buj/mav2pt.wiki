@@ -24,7 +24,7 @@
 
     Thank you athertop for advice and testing
     
-    Thank you florent for advice on working with my FlightDeck
+    Thank you florent for advice on working with FlightDeck
 
     *****************************************************************************
     
