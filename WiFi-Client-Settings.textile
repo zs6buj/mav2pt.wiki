@@ -47,3 +47,17 @@ and add the information for a TCP/IP access point link. The default IP address o
 Click OK, and then Connect. You will immediately see the parameter bar runs out to the right as the parameters are downloaded from the flight controller to QGC:
 
 ![img]https://i.imgur.com/8jam9a5.png[/img]!
+
+
+
+Station (Sta) Mode
+
+In this mode, the ESP32 converter board is the terminal, and it will be able to connect to any hotspot (AP), for example, to your home router or access point on a LAN. The router/AP will proved the IP address for the ESP32, and display it for the pilot to see. Then if your tablet connects to the same LAN, it will also be granted and IP in the same subnet range, and the two will be able to communicate. Let's assume that the AP provided IP address 192.168.1.197 to the ESP32 converter board.
+
+Open QGroundControl, touch the Q on the top left-hand side, and touch Comm Links, and ADD. Enter the fields as seen below:
+
+![img]https://i.imgur.com/wzaIrSC.png[/img]!
+
+Click Ok, and Connect. Voila!
+
+
