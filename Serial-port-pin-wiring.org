@@ -3,7 +3,7 @@
    1) SPort S       UART1   <--rx1 pin d12   Already inverted, S.Port in from single-wire combiner from Taranis bay, bottom pin
    2)               UART1   -->tx1 pin d14   Already inverted, S.Port out to single-wire combiner to Taranis bay, bottom pin             
    3) Mavlink       UART2   <--rx2 pin d9    Mavlink from Taranis to ESP32
-   4)               UART2   -->tx2 pin d10   Mavlink from Teensy to Taranis
+   4)               UART2   -->tx2 pin d10   Mavlink from ESP32 to Taranis
    5) Vcc 3.3V !
    6) GND
   
