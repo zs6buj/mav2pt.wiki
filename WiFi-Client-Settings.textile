@@ -2,7 +2,8 @@ The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UD
 
 Consider the situation where we have a remote terminal, for example QGroundControl running on a tablet.
 
-Access Point (AP) Mode
+*Access Point (AP) Mode*
+
 
 Find these lined in the source code and change them like this:
 
@@ -50,7 +51,9 @@ Click OK, and then Connect. You will immediately see the parameter bar runs out 
 
 
 
-Station (Sta) Mode
+
+
+*Station (Sta) Mode*
 
 Find and change these #define options in the code:
 <pre><code>
@@ -75,5 +78,19 @@ Open QGroundControl, touch the Q on the top left-hand side, and touch Comm Links
 ![img]https://i.imgur.com/wzaIrSC.png[/img]!
 
 Click Ok, and Connect. Voila!
+
+
+
+*Station Mode - UDP Protocol*
+
+The ESP32 converter board can also accept WiFi Mavlink telemetry *input* for decoding. For example, you may have an EZ-WiFibroadcast or similar HD video/telemetry link from the aircraft, with a Raspberry Pi board processing telemetry and video on the ground. That ground RPi can have its WiFi adapter activated and present as an access point with the SSID "EZ-WifiBroadcast". EZ-WiFibroadcast employs the UDP protocol, as the "fire and forget" nature of UDP better suits the application. To setup the ESP32 board for UDP, remain in STA mode, and find and make the following changes for the UDP protocol:
+
+<pre><code>// Choose one - for ESP32 only
+#define WiFi_Protocol 1    // TCP/IP
+//#define WiFi_Protocol 2    // UDP     - not supported in AP mode - use for WiFiBroadcast</code></pre>
+
+<pre><code>      const char *STAssid =     "EZ-WifiBroadcast";    // Target AP to connect to      <====
+      const char *STApw =       "wifibroadcast";      </code></pre>
+
 
 
