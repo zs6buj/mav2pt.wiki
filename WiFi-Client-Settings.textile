@@ -52,6 +52,22 @@ Click OK, and then Connect. You will immediately see the parameter bar runs out 
 
 Station (Sta) Mode
 
+Find and change these #define options in the code:
+<pre><code>
+// Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
+//#define WiFi_Mode   1  //AP            - not allowed for UDP protocol
+#define WiFi_Mode   2  // STA
+</code></pre>
+
+Also find and change the SSID and password of the access point to which you wish to connect. 
+
+<pre><code>    #if (WiFi_Mode == 2)  //  STA
+      const char *STAssid =     "TargetAPName";    // Target AP to connect to      <====
+      const char *STApw =       "targetPw";      // Change me!
+</code></pre>
+
+Now compile and flash;
+
 In this mode, the ESP32 converter board is the terminal, and it will be able to connect to any hotspot (AP), for example, to your home router or access point on a LAN. The router/AP will proved the IP address for the ESP32, and display it for the pilot to see. Then if your tablet connects to the same LAN, it will also be granted and IP in the same subnet range, and the two will be able to communicate. Let's assume that the AP provided IP address 192.168.1.197 to the ESP32 converter board.
 
 Open QGroundControl, touch the Q on the top left-hand side, and touch Comm Links, and ADD. Enter the fields as seen below:
