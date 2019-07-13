@@ -1,0 +1,23 @@
+The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UDP protocols, and two modes of connection.
+
+Consider the situation where we have a remote terminal, for example QGroundControl running on a tablet.
+
+Access Point (AP) Mode
+
+In this mode the pilot at the remote terminal scans for the access point (hotspot) name (SSID) "Mav2Passthru", selects it and enters the password to achieve connection. The password should be changed in the source code before compiling.  In the Arduino IDE use Edit/Find IDE "ssid" to locate the lines below, and change the password.
+
+      const char *APssid =    "Mav2Passthru";    // The AP SSID that we advertise  ====>
+      const char *APpw =      "password";        // Change me!
+
+Once the table or laptop is connected, launch QGroundControl, touch the Q in the top left hand corner, and touch Comm Links. My page looks like this:
+
+
+![img]https://i.imgur.com/HOItelv.png[/img]!
+
+Click on Add at the bottom of the page:
+
+![img]https://i.imgur.com/fheoTZN.png[/img]!
+
+and add the information for a TCP/IP access point link. The default IP address of the ESP32 converter is 192.168.4.1, and the default port is 5760.
+
+Click OK, and then Connect
