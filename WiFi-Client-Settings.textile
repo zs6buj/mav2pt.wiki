@@ -21,9 +21,10 @@ Find these lined in the source code and change them like this:
  //#define WiFi_Protocol 2    // UDP     - not supported in AP mode - use for WiFiBroadcast
 
 
- // Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
- //#define WiFi_Mode   1  //AP            - not allowed for UDP protocol
- #define WiFi_Mode   2  // STA
+
+// Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
+#define WiFi_Mode   1  //AP            - not allowed for UDP protocol
+//#define WiFi_Mode   2  // STA
 </code></pre>
 
 In this mode the pilot at the remote terminal scans for the access point (hotspot) name (SSID) "Mav2Passthru", selects it and enters the password to achieve connection. The password should be changed in the source code before compiling.  In the Arduino IDE use Edit/Find IDE "ssid" to locate the lines below, and change the password.
