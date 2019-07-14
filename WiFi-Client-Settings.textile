@@ -103,6 +103,29 @@ The ESP32 converter board can also accept WiFi Mavlink telemetry *input* for dec
 <pre><code>      const char *STAssid =     "EZ-WifiBroadcast";    // Target AP to connect to      <====
       const char *STApw =       "wifibroadcast";      </code></pre>
 
+
+*UDP to Ground Control Station*
+
+QGroundControl, Mission Planner and other GCSs also support the UDP protocol if you prefer. Set up the SEP32 board like this, then compile and flash.
+
+<pre><code><pre><code>// Choose one only of these GCS-side I/O channels
+// How does Mavlink telemetry leave the converter?
+// These are optional, and in addition to the S.Port telemetry output
+//#define GCS_Mavlink_IO  9    // NONE (default)
+//#define GCS_Mavlink_IO  0    // Serial Port        
+//#define GCS_Mavlink_IO  1    // BlueTooth Classic - ESP32 only
+#define GCS_Mavlink_IO  2    // WiFi - ESP32 only</code></pre></code></pre>
+
+<pre><code>// Choose one - for ESP32 only
+//#define WiFi_Protocol 1    // TCP/IP
+#define WiFi_Protocol 2    // UDP     </code></pre>
+
+
+<pre><code>// Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
+//#define WiFi_Mode   1  //AP            - not allowed for UDP protocol
+#define WiFi_Mode   2  // STA</code></pre>
+
+
 Here is an example link setup for QGC:
 
 ![img]https://i.imgur.com/af4VjUS.png[/img]!
