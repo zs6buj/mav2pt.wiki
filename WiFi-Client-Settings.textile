@@ -103,5 +103,7 @@ The ESP32 converter board can also accept WiFi Mavlink telemetry *input* for dec
 <pre><code>      const char *STAssid =     "EZ-WifiBroadcast";    // Target AP to connect to      <====
       const char *STApw =       "wifibroadcast";      </code></pre>
 
+Here is an example link setup for QGC:
 
+![img]https://i.imgur.com/af4VjUS.png[/img]!
 
