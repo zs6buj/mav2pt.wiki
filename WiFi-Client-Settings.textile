@@ -1,4 +1,4 @@
-The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UDP protocols, and two modes of connection.
+The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UDP protocols, and two modes of connection, namely Access Point (AP) or Station (STA)
 
 Consider the situation where we have a remote terminal, for example QGroundControl running on a tablet.
 
@@ -19,12 +19,12 @@ Find these lined in the source code and change them like this:
 
  // Choose one - for ESP32 only
  #define WiFi_Protocol 1    // TCP/IP
- //#define WiFi_Protocol 2    // UDP     - not supported in AP mode - use for WiFiBroadcast
+ //#define WiFi_Protocol 2    // UDP    
 
 
 
 // Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
-#define WiFi_Mode   1  //AP            - not allowed for UDP protocol
+#define WiFi_Mode   1  //AP            -
 //#define WiFi_Mode   2  // STA
 </code></pre>
 
@@ -58,7 +58,7 @@ Click OK, and then Connect. You will immediately see the parameter bar runs out 
 Find and change these #define options in the code:
 <pre><code>
 // Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
-//#define WiFi_Mode   1  //AP            - not allowed for UDP protocol
+//#define WiFi_Mode   1  //AP         
 #define WiFi_Mode   2  // STA
 </code></pre>
 
@@ -80,7 +80,6 @@ Open QGroundControl, touch the Q on the top left-hand side, and touch Comm Links
 Click Ok, and Connect. Voila!
 
 
-
 *Station Mode - UDP Protocol*
 
 The ESP32 converter board can also accept WiFi Mavlink telemetry *input* for decoding. For example, you may have an EZ-WiFibroadcast or similar HD video/telemetry link from the aircraft, with a Raspberry Pi board processing telemetry and video on the ground. That ground RPi can have its WiFi adapter activated and present as an access point with the SSID "EZ-WifiBroadcast". EZ-WiFibroadcast employs the UDP protocol, as the "fire and forget" nature of UDP better suits the application. To setup the ESP32 board for UDP, remain in STA mode, and find and make the following changes for the UDP protocol:
@@ -94,19 +93,19 @@ The ESP32 converter board can also accept WiFi Mavlink telemetry *input* for dec
 
 <pre><code>// Choose one - for ESP32 only
 //#define WiFi_Protocol 1    // TCP/IP
-#define WiFi_Protocol 2    // UDP     - not supported in AP mode - use for WiFiBroadcast</code></pre>
+#define WiFi_Protocol 2    // UDP      </code></pre>
 
 <pre><code>// Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
-#define WiFi_Mode   1  //AP            - not allowed for UDP protocol
+#define WiFi_Mode   1  //AP            
 //#define WiFi_Mode   2  // STA</code></pre>
 
 <pre><code>      const char *STAssid =     "EZ-WifiBroadcast";    // Target AP to connect to      <====
       const char *STApw =       "wifibroadcast";      </code></pre>
 
 
-*UDP to Ground Control Station*
+*UDP to Ground Control Station using Access Point mode*
 
-QGroundControl, Mission Planner and other GCSs also support the UDP protocol if you prefer. Set up the SEP32 board like this, then compile and flash.
+QGroundControl, Mission Planner and other GCSs also support the UDP protocol if you prefer. Using AP Mode is the easier option. Set up the ESP32 board like this, then compile and flash.
 
 <pre><code><pre><code>// Choose one only of these GCS-side I/O channels
 // How does Mavlink telemetry leave the converter?
@@ -122,11 +121,14 @@ QGroundControl, Mission Planner and other GCSs also support the UDP protocol if 
 
 
 <pre><code>// Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
-//#define WiFi_Mode   1  //AP            - not allowed for UDP protocol
-#define WiFi_Mode   2  // STA</code></pre>
+#define WiFi_Mode   1  //AP        
+//#define WiFi_Mode   2  // STA</code></pre>
 
 
-Here is an example link setup for QGC:
+Notice that this may be set up as the QGC default link:H
 
-![img]https://i.imgur.com/af4VjUS.png[/img]!
+![img]https://i.imgur.com/ZvTo3O7.png[/img]!
+
+![img]https://i.imgur.com/Ou11ITs.png[/img]!
+
 
