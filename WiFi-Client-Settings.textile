@@ -127,7 +127,7 @@ QGroundControl, Mission Planner and other GCSs also support the UDP protocol if 
 //#define WiFi_Mode   2  // STA</code></pre>
 
 
-Notice that this may be set up as the QGC default link:H
+Notice that this link may be set up as the QGC default
 
 ![img]https://i.imgur.com/ZvTo3O7.png[/img]!
 
