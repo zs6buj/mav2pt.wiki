@@ -103,6 +103,8 @@ The ESP32 converter board can also accept WiFi Mavlink telemetry *input* for dec
       const char *STApw =       "wifibroadcast";      </code></pre>
 
 
+
+
 *UDP to Ground Control Station using Access Point mode*
 
 QGroundControl, Mission Planner and other GCSs also support the UDP protocol if you prefer. Using AP Mode is the easier option. Set up the ESP32 board like this, then compile and flash.
