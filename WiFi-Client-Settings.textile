@@ -1,11 +1,44 @@
-The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UDP protocols, and two modes of connection, namely Access Point (AP) or Station (STA)
+The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UDP protocols, and two modes of connection, namely Access Point (AP) or Station (STA). These bi-directional connections are possible at both ends of the converter, the front-end from the flight-controller, or the back-end to the GCS.
+
+In AP mode, the ESP32 converter adopts IP 192.168.4.1 and advertises the hotspot name "Mav2Passthru" and password "password". (You should change your password before flashing). From your tablet or laptop, connect to this hotspot and your device will be allocated IP 192.168.4.2. Launch the ground control software of your choice.
+
+In STA mode, the ESP32 converter is a terminal device, and will connect to an AP device or LAN. For example, it can connect seamlessly to the ground-level Raspberry Pi of the EZ-WiFibroadcast system.
 
 Consider the situation where we have a remote terminal, for example QGroundControl running on a tablet.
 
-*Access Point (AP) Mode*
+*UDP to Ground Control Station using Access Point mode*
+
+QGroundControl, Mission Planner and other GCSs support the UDP and TCP/IP protocols. Using AP Mode and UDP is a quick and easy way to link your tablet or laptop to the ESP32 converter. Set up the ESP32 source code like this, then compile and flash.
+
+<pre><code><pre><code>// Choose one only of these GCS-side I/O channels
+// How does Mavlink telemetry leave the converter?
+// These are optional, and in addition to the S.Port telemetry output
+//#define GCS_Mavlink_IO  9    // NONE (default)
+//#define GCS_Mavlink_IO  0    // Serial Port        
+//#define GCS_Mavlink_IO  1    // BlueTooth Classic - ESP32 only
+#define GCS_Mavlink_IO  2    // WiFi - ESP32 only</code></pre></code></pre>
+
+<pre><code>// Choose one - for ESP32 only
+//#define WiFi_Protocol 1    // TCP/IP
+#define WiFi_Protocol 2    // UDP     </code></pre>
 
 
-Find these lined in the source code and change them like this:
+<pre><code>// Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
+#define WiFi_Mode   1  //AP        
+//#define WiFi_Mode   2  // STA</code></pre>
+
+
+Notice that this link may be set up as the QGC default
+
+![img]https://i.imgur.com/ZvTo3O7.png[/img]!
+
+![img]https://i.imgur.com/Ou11ITs.png[/img]!
+
+
+
+*Access Point (AP) Mode with TCP/IP*
+
+Find these lines in the source code and change them like this:
 
 <pre><code>
 // Choose one only of these GCS-side I/O channels
@@ -28,7 +61,7 @@ Find these lined in the source code and change them like this:
 //#define WiFi_Mode   2  // STA
 </code></pre>
 
-In this mode the pilot at the remote terminal scans for the access point (hotspot) name (SSID) "Mav2Passthru", selects it and enters the password to achieve connection. The password should be changed in the source code before compiling.  In the Arduino IDE use Edit/Find IDE "ssid" to locate the lines below, and change the password.
+ In the Arduino IDE use Edit/Find IDE "ssid" to locate the lines below, and change the password.
 <pre><code>
       const char *APssid =    "Mav2Passthru";    // The AP SSID that we advertise  ====>
       const char *APpw =      "password";        // Change me!
@@ -71,8 +104,6 @@ Also find and change the SSID and password of the access point to which you wish
 
 Now compile and flash;
 
-In this mode, the ESP32 converter board is the terminal, and it will be able to connect to any hotspot (AP), for example, to your home router or access point on a LAN. The router/AP will proved the IP address for the ESP32, and display it for the pilot to see. Then if your tablet connects to the same LAN, it will also be granted and IP in the same subnet range, and the two will be able to communicate. Let's assume that the AP provided IP address 192.168.1.197 to the ESP32 converter board.
-
 Open QGroundControl, touch the Q on the top left-hand side, and touch Comm Links, and ADD. Enter the fields as seen below:
 
 ![img]https://i.imgur.com/wzaIrSC.png[/img]!
@@ -105,32 +136,5 @@ The ESP32 converter board can also accept WiFi Mavlink telemetry *input* for dec
 
 
 
-*UDP to Ground Control Station using Access Point mode*
-
-QGroundControl, Mission Planner and other GCSs also support the UDP protocol if you prefer. Using AP Mode is the easier option. Set up the ESP32 board like this, then compile and flash.
-
-<pre><code><pre><code>// Choose one only of these GCS-side I/O channels
-// How does Mavlink telemetry leave the converter?
-// These are optional, and in addition to the S.Port telemetry output
-//#define GCS_Mavlink_IO  9    // NONE (default)
-//#define GCS_Mavlink_IO  0    // Serial Port        
-//#define GCS_Mavlink_IO  1    // BlueTooth Classic - ESP32 only
-#define GCS_Mavlink_IO  2    // WiFi - ESP32 only</code></pre></code></pre>
-
-<pre><code>// Choose one - for ESP32 only
-//#define WiFi_Protocol 1    // TCP/IP
-#define WiFi_Protocol 2    // UDP     </code></pre>
-
-
-<pre><code>// Choose one - AP means advertise as an access point (hotspot). STA means connect to a known host
-#define WiFi_Mode   1  //AP        
-//#define WiFi_Mode   2  // STA</code></pre>
-
-
-Notice that this link may be set up as the QGC default
-
-![img]https://i.imgur.com/ZvTo3O7.png[/img]!
-
-![img]https://i.imgur.com/Ou11ITs.png[/img]!
 
 
