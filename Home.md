@@ -10,7 +10,7 @@
     
  ## What is Mav2Passthru, and why do I need it?
   
-*   *Mav2Passthru* is firmware to convert Mavlink telemetry to FrSky Passthru telemetry. 
+*   *Mav2Passthru* is firmware to convert Mavlink telemetry to FrSky _Passthru_ telemetry. 
 
 *   *Passthru* is the name given to the FrSky compatible telemetry protocol characterised as "DIY", or non-proprietary.
 
