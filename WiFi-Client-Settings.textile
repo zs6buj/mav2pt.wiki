@@ -6,7 +6,7 @@ The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UD
 
 In AP mode, the ESP32 converter adopts IP 192.168.4.1 and advertises the hotspot name "Mav2Passthru" and password "password". (You should change your password before flashing). From your tablet or laptop, connect to this hotspot and your device will be allocated IP 192.168.4.2. Launch the ground control software of your choice.
 
-In STA mode, the ESP32 converter is a terminal device, and will connect to an AP device or LAN and be allocated an IP. For example, it can connect seamlessly to the ground-level Raspberry Pi of the EZ-WiFibroadcast system.
+In STA mode, the ESP32 converter is a terminal device, and will connect to an AP device or LAN and be allocated an IP. For example, it can connect seamlessly to the ground-side Raspberry Pi of the EZ-WiFibroadcast system.
 
 Consider the situation where we have a remote terminal, for example QGroundControl running on a tablet.
 
