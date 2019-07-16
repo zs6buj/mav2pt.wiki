@@ -1,14 +1,20 @@
+<pre><code>NOTE:   ******* A WiFi session will not start until the activateWiFi button is pressed ********</code></pre>
+
+On the ESP32 Dev Board, activateWiFi occurs when GPIO15 is momentarily grounded. Other ESP32 boards may use alternative GPIO pins.
+
 The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UDP protocols, and two modes of connection, namely Access Point (AP) or Station (STA). These bi-directional connections are possible at both ends of the converter, the front-end from the flight-controller, or the back-end to the GCS.
 
 In AP mode, the ESP32 converter adopts IP 192.168.4.1 and advertises the hotspot name "Mav2Passthru" and password "password". (You should change your password before flashing). From your tablet or laptop, connect to this hotspot and your device will be allocated IP 192.168.4.2. Launch the ground control software of your choice.
 
-In STA mode, the ESP32 converter is a terminal device, and will connect to an AP device or LAN. For example, it can connect seamlessly to the ground-level Raspberry Pi of the EZ-WiFibroadcast system.
+In STA mode, the ESP32 converter is a terminal device, and will connect to an AP device or LAN and be allocated an IP. For example, it can connect seamlessly to the ground-level Raspberry Pi of the EZ-WiFibroadcast system.
 
 Consider the situation where we have a remote terminal, for example QGroundControl running on a tablet.
 
 *UDP to Ground Control Station using Access Point mode*
 
-QGroundControl, Mission Planner and other GCSs support the UDP and TCP/IP protocols. Using AP Mode and UDP is a quick and easy way to link your tablet or laptop to the ESP32 converter. Set up the ESP32 source code like this, then compile and flash.
+This is the default connection mode for QGroundControl and it should auto-connect.
+
+Set up the ESP32 source code like this, then compile and flash.
 
 <pre><code><pre><code>// Choose one only of these GCS-side I/O channels
 // How does Mavlink telemetry leave the converter?
