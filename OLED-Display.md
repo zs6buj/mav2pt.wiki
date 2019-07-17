@@ -4,4 +4,6 @@ The SDA and SCL pins are wired to the ESP32 Dev Board default I2C pins 21 and 22
 
 Using the Adafruit_SSD1306 library, *MAV2Passthru* displays general status information in 21 characters x 8 scrolling lines like this
 
-![](https://i.imgur.com/fARa8Ee.jpg)
+
+
+![](https://i.imgur.com/sTwxw4Q.jpg)
