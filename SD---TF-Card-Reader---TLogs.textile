@@ -10,7 +10,7 @@ Check your board as alternative pins may have been used!
 
 Before compiling, a modification is required to header file SD.h to increase the SPI clock speed from 4MHz to 25MHz to exploit the faster class 10 SD cards. The header is located here on my PC:
 
-<pre><code>C:\Users\Eric\AppData\Local\Arduino15\packages\esp32\hardware\esp32\1.0.2\libraries\SD\src  </code></pre>
+<pre><code>C:\Users\YourUserName\AppData\Local\Arduino15\packages\esp32\hardware\esp32\1.0.2\libraries\SD\src  </code></pre>
 
 Find and change the line as shown here:
 
