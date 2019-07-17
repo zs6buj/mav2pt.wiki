@@ -8,6 +8,15 @@ CS = 5,    MOSI = 23,   MISO = 19,   SCK = 18,    3.3V,   GND
 
 Check your board as alternative pins may have been used!
 
+Before compiling, a modification is required to header file SD.h to increase the SPI clock speed from 4MHz to 25MHz to exploit the faster class 10 SD cards. The header is located here on my PC:
+
+<pre><code>C:\Users\Eric\AppData\Local\Arduino15\packages\esp32\hardware\esp32\1.0.2\libraries\SD\src  </code></pre>
+
+Make change the line as shown here:
+
+<pre><code> bool begin(uint8_t ssPin=SS, SPIClass &spi=SPI, uint32_t frequency=25000000, const char * mountpoint="/sd", uint8_t max_files=15);  </code></pre>
+
+
 To activate outgoing SD card functionality, i.e. to write a TLOG file of all Mavlink telemetry packets processed, find and un-comment this line like this:
 
 <pre><code>#define GCS_Mavlink_SD      // SD Card  - for ESP32 only
