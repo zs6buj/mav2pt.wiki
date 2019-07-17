@@ -14,7 +14,7 @@ Before compiling, a modification is required to header file SD.h to increase the
 
 Find and change the line as shown here:
 
-<pre><code> bool begin(uint8_t ssPin=SS, SPIClass &spi=SPI, uint32_t frequency=25E6, const char * mountpoint="/sd", uint8_t max_files=5);  </code></pre>
+<pre><code> bool begin(uint8_t ssPin=SS, SPIClass &spi=SPI, uint32_t frequency=25000000, const char * mountpoint="/sd", uint8_t max_files=5);  </code></pre>
 
 
 To activate outgoing SD card functionality, i.e. to write a TLOG file of all Mavlink telemetry packets processed, find and un-comment this line like this:
