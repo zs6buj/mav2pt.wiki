@@ -19,7 +19,8 @@
 
 *   *Passthru* protocol telemetry is required for Craft & Theory's [FlightDeck](http://www.craftandtheoryllc.com/flightdeck-taranis-opentx-ardupilot-arducopter-pixhawk-2-cube-servo-frsky-x9d-x7-q-x7-qx7-telemetry-smartport-smart-port-serial/. )
 
-*  *Passthru* protocol telemetry is optional (type=10) on Ardupilot, but not supported by the PX4 flight stack (as at July 2019)
+*  *Passthru* protocol telemetry is optional (type=10) on Ardupilot, but not supported by the PX4 flight stack (as at July 2019). 
+*  The older APM 5.2 flight controllers, and the Radiolink Mini Pix do do support *Passthru* (as at July 2019)
 
 *  Many medium and long range telemetry / command radio systems support Mavlink, but not *Passthru* (as at July 2019)
 
