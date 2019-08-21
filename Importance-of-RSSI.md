@@ -1,8 +1,24 @@
 The LUA scripts from yaapu and Craft and Theory (FlightDeck), running on a Taranis or similar TX, expect to receive a regular telemetry frame reporting adequate RSSI (rf signal strength). In the absence of such a frame, the Taranis reports "Telemetry Lost".
 
-This converter receives the RSSI information from the Flight Computer via a Mavlink record type #65 (MAVLINK_MSG_ID_RC_CHANNELS), and creates a Frsky sensor frame type 0xF101 for the Taranis and LUA script to interpret.
+This converter receives the RSSI information from the Flight Computer via Mavlink telemetry, and creates a Frsky sensor frame type 0xF101 for the Taranis and LUA script to interpret. This must be done at a frequency less than 1Hz to be effective.
 
-On ULRS systems, for example, you can set up RSSI to be encoded on PWM channel 16 or an unused channel of your choice.  Ardupilot will then report this RSSI through record type #65 to the Taranis, and onward to the LUA script.
+Mav2Passthru supports three popular methods of determining RSSI
+
+1. Receiver protocol - the RSSI is embedded in the FrSky sensor telemetry - default.
+2. A designated RC PWM channel. ULRS, QLRS and some other long-range telemetry systems use a configuration tool to 
+   designate an unused RC channel that carries the RSSI value.
+3.  SiK telemetry modems, and long-range systems like RFD900x that use the SiK firmware, inject a special RSSI record into 
+   the Mavlink telemetry carried by the system.
+
+Before compiling and flashing Mav2Passthru, select the RSSI source by un-commenting the applicable line of code
+
+`//#define RSSI_Source         0         // default FrSky receiver`
+
+`//#define RSSI_Source         1         // designated RC PWM channel - ULRS, QLRS....`
+
+`#define RSSI_Source         2         // frame #109 injected by SiK radio firmware into Mavlink stream - `
+
+`//#define RSSI_Source         3         // Dummy RSSI - fixed at 70% - use for debugging only`
 
 Note that in Relay_Mode, two RSSI instances are reported:
 1. The RSSI of the received signal at the aircraft - instance 28
