@@ -1,21 +1,27 @@
- Connections to ESP32 Dev Board are: 
-   0) USB           UART0                    Flashing and serial monitor for debug
-   1) SPort S       UART1   <--rx1 pin d12   Already inverted, S.Port in from single-wire combiner from XSR or Taranis bay, bottom pin
-   2)               UART1   -->tx1 pin d14   Already inverted, S.Port out to single-wire combiner to XSR or Taranis bay, bottom pin             
-   3) Mavlink       UART2   <--rx2 pin d9    Mavlink source to ESP32
-   4)               UART2   -->tx2 pin d10   Mavlink source from ESP32 
-   5) Vcc 3.3V !
-   6) GND
+   Connections to ESP32 Dev Board are: 
+   0) USB           UART0                   Flashing and serial monitor for debug
+   1) SPort S       UART1   <--rx1 pin 12   Already inverted, S.Port in from single-wire combiner from XSR or Taranis bay, bottom pin
+   2)               UART1   -->tx1 pin 14   Already inverted, S.Port out to single-wire combiner to XSR or Taranis bay, bottom pin             
+   3) Mavlink       UART2   <--rx2 pin 16   Mavlink source to ESP32 - FC_Mav_rxPin
+   4)               UART2   -->tx2 pin 17   Mavlink source from ESP32 
+   5) MavStatusLed                 pin 02   BoardLed   
+   6) BufStatusLed                 pin 13   Buffer oversflow indication       
+   7) SDA                          pin 21   For optional OLED Display 
+   8) SCL                          pin 22   For optional OLED Display 
+  10) GND
   
+    
    Connections to Teensy3.2 are:
     0) USB                         Flashing and serial monitor for debug
     1) SPort S     -->tx1 Pin 1    S.Port out to XSR  or Taranis bay, bottom pin
-    2) Mavlink_In  <--rx2 Pin 9    Mavlink source to Teensy
+    2) Mavlink_In  <--rx2 Pin 9    Mavlink source to Teensy - FC_Mav_rxPin
     3) Mavlink_In  -->tx2 Pin 10   Mavlink source to Taranis
     4) Mavlink_Out <--rx3 Pin 7    Optional feature - see #defined
     5) Mavlink_Out -->tx3 Pin 8    Optional feature - see #defined
-    6) Vcc 3.3V !
-    7) GND
+    6) MavStatusLed       Pin 13   BoardLed
+    7) BufStatusLed  1
+    8) Vcc 3.3V !
+    9) GND
 
    Connections to Blue Pill STM32F103C  are:
    
@@ -24,19 +30,20 @@
     
     1) SPort S     UART1   -->tx2 Pin A2   Serial1 to inverter, convert to single wire then to S.Port
     2) SPort S     UART1   <--rx2 Pin A3   Serial1 To inverter, convert to single wire then to S.Port
-    3) Mavlink_In  UART2   -->tx3 Pin B10  Serial2 Mavlink source STM32  
-    4) Mavlink_In  UART2   <--rx3 Pin B11  Serial2 Mavlink source to STM32  
-    5) Vcc 3.3V !
-    6) GND
+    3) Mavlink_In  UART2   <--rx3 Pin B11  Serial2 Mavlink source to STM32 - FC_Mav_rxPin 
+    4) Mavlink_In  UART2   -->tx3 Pin B10  Serial2 Mavlink source STM32 
+    5) MavStatusLed               Pin C13  BoardLed
+    6) BufStatusLed               Pin C14     
+    7) Vcc 3.3V !
+    8) GND
 
    Connections to Maple Mini STM32F103C are:
     0) USB                          Flashing and serial monitor for debug
     1) SPort S     -->tx1 Pin A10   Serial1 to inverter, convert to single wire then to S.Port
     2) SPort S     <--rx1 Pin A9    Serial1 To inverter, convert to single wire then to S.Port
-    3) Mavlink_In  -->tx2 Pin A2    Serial2 Mavlink from STM32 
-    4) Mavlink_In  <--rx2 Pin A3    Serial2 Mavlink source to STM32 
-    5) Mavlink_Out -->tx3 Pin B10   Optional feature - see #defined
-    6) Mavlink_Out <--rx3 Pin B11   Optional feature - see #defined
+    3) Mavlink_In  <--rx2 Pin A3    8  Serial2 Mavlink source to STM32 - FC_Mav_rxPin  
+    4) Mavlink_In  -->tx2 Pin A2       Serial2 Mavlink from STM32 
+    5) MavStatusLed       Pin B1    33     
+    6) BufStatusLed       Pin       34 
     7) Vcc 3.3V !
     8) GND  
-     
