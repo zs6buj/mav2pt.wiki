@@ -1,7 +1,7 @@
 
 ***
 
-#   Welcome to the *Mav2Passthru* wiki
+#   Welcome to the *Mav2Passthru* (*Mav2PT*) wiki
 
 ***
 
