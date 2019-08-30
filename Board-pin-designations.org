@@ -5,10 +5,10 @@
    3) Mavlink       UART2   <--rx2 Pin 16   Mavlink source to ESP32 - FC_Mav_rxPin
    4)               UART2   -->tx2 Pin 17   Mavlink source from ESP32 
    5) MavStatusLed                 Pin 02   BoardLed   
-   6) BufStatusLed                 Pin 13   Buffer oversflow indication       
-   7) SDA                          Pin 21   For optional OLED Display 
-   7) startWiFiPin                 Pin 15   Optional - Ground to start WiFi of see #defined option
-   8) SCL                          Pin 22   For optional OLED Display 
+   6) BufStatusLed                 Pin 13   Buffer overflow indication 
+   7) startWiFiPin                 Pin 15   Optional - Ground to start WiFi of see #defined option      
+   8) SDA                          Pin 21   For optional OLED Display 
+   9) SCL                          Pin 22   For optional OLED Display 
   10) GND
   
     
@@ -48,4 +48,4 @@
     6) BufStatusLed       Pin       34 
     7) Vcc 3.3V !
     8) GND   
-     
+    
