@@ -1,9 +1,7 @@
-Connections to ESP32 Dev Board are: 
+  Connections to ESP32 Dev Board are: 
    0) USB           UART0                   Flashing and serial monitor for debug
-   1) SPort S       UART1   <--rx1 Pin 12   Already inverted, S.Port in from single-wire combiner from XSR or Taranis bay, 
-                                            bottom pin
-   2)               UART1   -->tx1 Pin 14   Already inverted, S.Port out to single-wire combiner to XSR or Taranis bay, 
-                                            bottom pin             
+   1) SPort S       UART1   <--rx1 Pin 12   Already inverted, S.Port in from single-wire combiner from XSR or Taranis bay, bottom pin
+   2)               UART1   -->tx1 Pin 14   Already inverted, S.Port out to single-wire combiner to XSR or Taranis bay, bottom pin             
    3) Mavlink       UART2   <--rx2 Pin 16   Mavlink source to ESP32 - FC_Mav_rxPin
    4)               UART2   -->tx2 Pin 17   Mavlink source from ESP32 
    5) MavStatusLed                 Pin 02   BoardLed   
@@ -20,7 +18,6 @@ Connections to ESP32 Dev Board are:
   
   14) Vcc 3.3V !
   15) GND
-
   
     
    Connections to Teensy3.2 are:
@@ -58,5 +55,4 @@ Connections to ESP32 Dev Board are:
     5) MavStatusLed       Pin B1    33     
     6) BufStatusLed       Pin       34 
     7) Vcc 3.3V !
-    8) GND   
-    
+    8) GND  
