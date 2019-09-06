@@ -1,4 +1,7 @@
-### Espressif ESP32_D
+### Espressif ESP32_D (Dual Core)
+
+The board used for this project is described as "Official DOIT ESP32 Development Board" and has 30 pins.  See [here](https://www.aliexpress.com/item/32836550008.html?algo_pvid=c3b7fe96-5724-46e6-ace4-5ad35237799f&algo_expid=c3b7fe96-5724-46e6-ace4-5ad35237799f-5&btsid=37713875-22b2-4100-bbc2-b37ed03f6f17&ws_ab_test=searchweb0_0,searchweb201602_9,searchweb201603_53). I have seen variants with the same or similar descriptions advertised on-line, with widely differing prices and quality. Pin counts varying from 28 to 38 as the board maker may choose to exposed more or less pins of the embedded SOC. Remarkably all the ones I have bought have worked. Physical pin markings vary according to the whims of the board makers, but the numbering generally relates back to the Espressif SOC's GPIO numbers. 
+
 
 Processors:
 * CPU: Xtensa dual-core (or single-core) 32-bit LX6 microprocessor, operating at 160 or 240 MHz and performing at up to 600 DMIPS
