@@ -1,4 +1,4 @@
-When uControllers talk to FrSky equipment they need signal inversion, and sometimes they need Bi-Directional two-wire to single-wire conversion.
+When uControllers talk to FrSky equipment they need signal inversion, and sometimes they need bi-directional two-wire to single-wire conversion.
 
 Yes it can be a little tricky! In summary, it works like this:
 
