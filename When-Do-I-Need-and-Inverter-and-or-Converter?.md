@@ -10,7 +10,7 @@ The ESP32 variants have the capability of inverting the signal, but not converti
 
 The STM32F103C variants have no capability of inverting the signal, and no capability of converting to single wire. So we must invert the pulses and also  do the two-wire to single-wire conversion when talking to an XSR, because we need to slot in our packets.
 
-However...
+However, in **Ground Mode**...
 
 **When the Mav2PT talks to the Taranis/Horus** and not a receiver like the XSR, **it does not need to interleave packets**. It therefore does not need to read anything, and **therefore only Mav2PT txPin to Tarnis/Horus S.Port (rx) pin is required**. OpenTX simply reads the sensor packets, and combines them with any sensor packets received from the receiver on the 'craft.
 
