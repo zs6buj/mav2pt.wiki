@@ -1,6 +1,6 @@
 When uControllers talk to FrSky equipment they need signal inversion, and sometimes they need bi-directional two-wire to single-wire conversion.
 
-Yes it can be a little tricky! In summary, it works like this:
+Yes, connecting the Mav2PT to a FrSky receiver or Taranis/Horus van be a little tricky! In summary, it works like this:
 
 In **Air Mode and Relay Mode**, the **_Mav2PT_** converter talks to a FrSky receiver (say XSR), and interleaves sensor packets into the sensor stream going down to the Horus/Taranis. In order to interleave a packet at exactly the right moment, it has to **READ** from the XSR and slot into a suitable gap in the stream. So the data read must get back into the **_Mav2PT_**.
 
