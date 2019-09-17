@@ -16,4 +16,4 @@ However, in **Ground Mode**...
 
 **So, in Ground Mode, one wire (plus ground of course)  is always enough.** This is true of the ESP32, the Teensy 3.x and the STM32 variants.
 
-In this mode, however, **the STM32F103C variants must** naturally **still invert the signal** with an external inverter because the are talking to a FrSky device.
+In this mode, however, **the STM32F103C variants must** naturally **still invert the signal** with an external inverter because they are talking to a FrSky device.
