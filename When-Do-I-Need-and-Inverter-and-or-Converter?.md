@@ -1,6 +1,10 @@
+#### News Flash:
+ I recently found [this](https://www.banggood.com/FrSky-Yaapu-Telemetry-Converter-Cable-Pixhawk-to-Horus-X10S-X12S-Taranis-X9DP-QX7X7S-Smart-Port-Receiver-X8R-X4R-XSR-RS8R-p-1535564.html?rmmds=buy&cur_warehouse=CN) simple converter cable for sale on the web for about $9. It is small and neat, with flexible silicon insulated cables and works well for me.
+
+--------------------------------------------------------------------------------------------------------------------
 When the **_Mav2PT_** talks to FrSky equipment it requires signal inversion, and sometimes it requires bi-directional _two-wire to single-wire_ conversion. Yes, connecting the **_Mav2PT_** to a FrSky receiver or Taranis/Horus can be a little tricky! In summary, it works like this:
 
-In **Air Mode and Relay Mode**, the Mav2PT converter talks to a FrSky receiver (say XSR), and interleaves sensor packets into the sensor stream going down to the Horus/Taranis. In order to interleave a packet at exactly the right moment, it has to **read** from the XSR and slot into a suitable gap in the stream. So the data read from the XSR must get all the way back into the **_Mav2PT_**.
+In **Air Mode and Relay Mode**, the Mav2PT converter talks to a FrSky receiver (say XSR), and interleaves sensor packets into the sensor stream going down to the Horus/Taranis. In order to interleave a packet at exactly the right moment, it has to **read** from the XSR and slot into a suitable gap in the stream. The data thus read from the XSR must get all the way back into the **_Mav2PT_**.
 
 
 However, in **Ground Mode**, when the **_Mav2PT_** talks to the Taranis/Horus and not a receiver like the XSR, **it does not need to interleave packets**. It therefore does not need to read anything, and **therefore only requires a Mav2PT-txPin to Tarnis/Horus S.Port (rx) pin link**. The OpenTX simply reads the sensor packets, and combines them with any sensor packets received from the receiver on the 'craft. **So, in Ground Mode, one wire (plus ground of course)  is always enough.** This is true of the ESP32, the Teensy 3.x and the STM32 variants.
