@@ -1,16 +1,16 @@
 
 ***
 
-#   Welcome to the *Mav2Passthru* (*Mav2PT*) wiki
+#   Welcome to the *Mav2PT* (*Mav2Passthru* ) wiki
 
 ***
 
 
 
     
- ## What is Mav2Passthru, and why do I need it?
+ ## What is Mav2PT, and why do I need it?
   
-*   *Mav2Passthru* is firmware to convert Mavlink telemetry to FrSky _Passthru_ telemetry. 
+*   *Mav2Passthru* is firmware to translate Mavlink telemetry to FrSky _Passthru_ telemetry. 
 
 *   *Passthru* is the name given to the FrSky compatible telemetry protocol characterised as "DIY", or non-proprietary.
 
@@ -29,16 +29,14 @@
 *   *Mav2Passthru* can be configured to run in one of three modes:
 ### Ground Mode
 
-In ground mode, the *Mav2Passthru* converter is usually co-located with a long-range XJT radio long-range module in the back bay of the Taranis/Horus. It accepts Mavlink telemetry from the XJT module, converts it into *Passthru* protocol 
- telemetry, and feeds that into the S.Port of the Taranis/Horus. Since there is no FrSky receiver to provide sensor polling, a routine in the firmware emulates FrSky receiver sensor polling. 
+In ground mode, the *Mav2Passthru* protocol translator is usually co-located with a long-range XJT radio long-range module in the back bay of the Taranis/Horus. It accepts Mavlink telemetry from the XJT module, translates it into *Passthru* protocol telemetry, and feeds that into the S.Port of the Taranis/Horus. Since there is no FrSky receiver to provide sensor polling, a routine in the firmware emulates FrSky receiver sensor polling. 
 
 ### Air Mode
 
-In air mode, the *Mav2Passthru* converter is located on the aircraft between the Flight Controller and a FrSky receiver. It converts Mavlink out of a Pixhawk or APM flight controller and feeds *Passthru* telemetry to the FrSky receiver, which in turn sends it to a Taranis/Horus on the ground. In this situation it responds to the FrSky receiver's sensor polling. This mode is necessary for older Arducopter and PX4 flight controllers which cannot natively send *Passthru* telemetry.
+In air mode, the *Mav2Passthru* protocol translator is located on the aircraft between the Flight Controller and a FrSky receiver. It converts Mavlink out of a Pixhawk or APM flight controller and feeds *Passthru* telemetry to the FrSky receiver, which in turn sends it to a Taranis/Horus on the ground. In this situation it responds to the FrSky receiver's sensor polling. This mode is necessary for older Arducopter and PX4 flight controllers which cannot natively send *Passthru* telemetry.
 
 ### Relay Mode
-This hybrid mode is useful where an air-side LRS tranceiver (trx) (like the DragonLink or Orange) communicates with a matching ground-side trx located in a "relay" box near using Mavlink telemetry. The UHF trx in the relay box feeds Mavlink telemetry into the *Mav2Passthru* converter, and the converter in turn feeds FrSky *Passthru* telemetry into a FrSky receiver (like an XSR), also located in the relay box. The XSR receiver (actually a transceiver - trx) then communicates on 
-the RC band with a Taranis/Horus nearby. In these circumstances the converter need not emulate sensor polling, as the FrSky receiver will provide it. However, the converter must determine the true RSSI of the air link and forward it, as the RSSI forwarded by the FrSky receiver in the relay box will incorrectly be that of the short terrestrial link from the relay box to the Taranis. 
+This hybrid mode is useful where an air-side LRS tranceiver (trx) (like the DragonLink or Orange) communicates with a matching ground-side trx located in a "relay" box near using Mavlink telemetry. The UHF trx in the relay box feeds Mavlink telemetry into the *Mav2Passthru* protocol translator, and the translator in turn feeds FrSky *Passthru* telemetry into a FrSky receiver (like an XSR), also located in the relay box. The XSR receiver (actually a transceiver - trx) then communicates on the RC band with a Taranis/Horus nearby. In these circumstances the converter need not emulate sensor polling, as the FrSky receiver will provide it. However, the translator must determine the true RSSI of the air link and forward it, as the RSSI forwarded by the FrSky receiver in the relay box will incorrectly be that of the short terrestrial link from the relay box to the Taranis. 
 
 ### Suitable uController Boards
 
