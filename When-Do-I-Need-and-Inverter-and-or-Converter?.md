@@ -4,7 +4,7 @@
 --------------------------------------------------------------------------------------------------------------------
 When the **_Mav2PT_** talks to FrSky equipment it requires signal inversion, and sometimes it requires bi-directional _two-wire to single-wire_ conversion. Yes, connecting the **_Mav2PT_** to a FrSky receiver or Taranis/Horus can be a little tricky! In summary, it works like this:
 
-In **Air Mode and Relay Mode**, the Mav2PT converter talks to a FrSky receiver (say XSR), and interleaves sensor packets into the sensor stream going down to the Horus/Taranis. In order to interleave a packet at exactly the right moment, it has to **read** from the XSR and slot into a suitable gap in the stream. The data thus read from the XSR must get all the way back into the **_Mav2PT_**.
+In **Air Mode and Relay Mode**, the Mav2PT converter talks to a FrSky receiver (say XSR), and interleaves sensor packets into the sensor stream going down to the Horus/Taranis. In order to interleave a packet at exactly the right moment, it has to **read** from the XSR and send**** into a suitable gap in the stream. The data thus read from the XSR must get all the way back into the **_Mav2PT_**.
 
 
 However, in **Ground Mode**, when the **_Mav2PT_** talks to the Taranis/Horus and not a receiver like the XSR, **it does not need to interleave packets**. It therefore does not need to read anything, and **therefore only requires a Mav2PT-txPin to Tarnis/Horus S.Port (rx) pin link**. The OpenTX simply reads the sensor packets, and combines them with any sensor packets received from the receiver on the 'craft. **So, in Ground Mode, one wire (plus ground of course)  is always enough.** This is true of the ESP32, the Teensy 3.x and the STM32 variants.
