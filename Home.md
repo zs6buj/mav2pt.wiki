@@ -8,7 +8,7 @@
 
 
     
- ## What is Mav2PT, and why do I need it?
+ ## What is the Mav2PT protocal translator, and why do I need it?
   
 *   *Mav2Passthru* is firmware to translate Mavlink telemetry to FrSky _Passthru_ telemetry. 
 
