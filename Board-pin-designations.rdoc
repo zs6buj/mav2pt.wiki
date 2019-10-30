@@ -1,8 +1,6 @@
-Connections to ESP32 and ESP8266 boards depend on the board variant
+   Connections to ESP32 and ESP8266 boards depend on the board variant
 
     Go to config.h tab and look for "S E L E C T   E S P   B O A R D   V A R I A N T" 
-
-  
     
    Connections to Teensy3.2 are:
     0) USB                         Flashing and serial monitor for debug
