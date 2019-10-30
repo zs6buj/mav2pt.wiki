@@ -41,9 +41,9 @@ Set up the ESP32 source code like this, then compile and flash.
 
 Notice that this link may be set up as the QGC default
 
-![img]https://i.imgur.com/ZvTo3O7.png[/img]!
+![img]https://i.imgur.com/avjWK9C.png?1[/img][/img]!
 
-![img]https://i.imgur.com/Ou11ITs.png[/img]!
+![img]https://i.imgur.com/WXxXDGA.png?1[/img]!
 
 
 
