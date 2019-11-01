@@ -10,7 +10,7 @@
     4) Mavlink_Out <--rx3 Pin 7    Optional feature - see #defined
     5) Mavlink_Out -->tx3 Pin 8    Optional feature - see #defined
     6) MavStatusLed       Pin 13   BoardLed
-    7) BufStatusLed  1
+    7) BufStatusLed       Pin 14
     8) Vcc 3.3V !
     9) GND
 
