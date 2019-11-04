@@ -12,9 +12,9 @@ Mav2Passthru supports three popular methods of determining RSSI
 
 Before compiling and flashing Mav2Passthru, select the RSSI source by un-commenting the applicable line of code
 
-`//#define RSSI_Source         0         // default FrSky receiver`
+`//#define RSSI_Source         0         // default FrSky receiver or ULRS (firmware emulates embedded rssi)
 
-`//#define RSSI_Source         1         // designated RC PWM channel - ULRS, QLRS....`
+`//#define RSSI_Source         1         // Designated RC PWM channel - QLRS, Dragonlink ....
 
 `#define RSSI_Source         2         // frame #109 injected by SiK radio firmware into Mavlink stream - `
 
