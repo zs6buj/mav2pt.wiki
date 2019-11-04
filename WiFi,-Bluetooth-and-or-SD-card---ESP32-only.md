@@ -19,7 +19,7 @@ Before compile/flashing, be sure to select the desired options as:
 `//#define GCS_Mavlink_SD       // SD Card - ESP32 only - mutually inclusive with other GCS I/O`
 
 `#define BT_Master_Mode true    // Master connects to BT_Slave_Name --- false for BT Slave Mode`
-`const char* BT_Slave_Name   =   "Crossfire 0277";`
+`const char* BT_Slave_Name   =   "Crossfire 0277";      //Example`
 
 `#define Start_WiFi         // Start WiFi at startup, override startWiFi Pin`
 
