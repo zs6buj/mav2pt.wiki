@@ -9,17 +9,22 @@ Before compile/flashing, be sure to select the desired options as:
 `//#define FC_Mavlink_IO  2    // WiFi - ESP32 or ESP8266 only`
 `//#define FC_Mavlink_IO  3    // SD Card / TF - ESP32 only`
 
-`// Choose one only of these GCS-side I/O channels`
-`// How does Mavlink telemetry leave the converter?`
-`// These are optional, and in addition to the S.Port telemetry output`
-`//#define GCS_Mavlink_IO  9    // NONE (default)`
-`//#define GCS_Mavlink_IO  0    // Serial Port  - Only Teensy 3.x and Maple Mini  have Serial3     `
-`//#define GCS_Mavlink_IO  1    // BlueTooth Classic - ESP32 only`
-`#define GCS_Mavlink_IO  2    // WiFi - ESP32 and ESP8266 only`
-`//#define GCS_Mavlink_SD       // SD Card - ESP32 only - mutually inclusive with other GCS I/O`
+`// Choose one only of these GCS-side I/O channels
+'// How does Mavlink telemetry leave the converter?
+'// These are optional, and in addition to the S.Port telemetry output
+'//#define GCS_Mavlink_IO  9    // NONE (default)
+'//#define GCS_Mavlink_IO  0    // Serial Port  - Only Teensy 3.x and Maple Mini  have Serial3     
+'//#define GCS_Mavlink_IO  1    // BlueTooth Classic - ESP32 only
+'//#define GCS_Mavlink_IO  2    // WiFi - ESP32 and ESP8266 only
+'#define GCS_Mavlink_IO  3    // WiFi AND Bluetooth simultaneously - ESP32 and ESP8266 only
 
-`#define BT_Master_Mode true    // Master connects to BT_Slave_Name --- false for BT Slave Mode`
-`const char* BT_Slave_Name   =   "Crossfire 0277";      //Example`
+// NOTE: The Bluetooth class library uses a great deal of application memory. During Compile/Flash
+//  you may need to select Tools/Partition Scheme: "Minimal SPIFFS (1.9MB APP ...)
+
+//#define GCS_Mavlink_SD       // SD Card - ESP32 only - mutually inclusive with other GCS I/O
+
+//#define BT_Master_Mode true    // Master connects to BT_Slave_Name --- false for BT Slave Mode
+const char* BT_Slave_Name   =   "Crossfire 0277";  // Example
 
 `#define Start_WiFi         // Start WiFi at startup, override startWiFi Pin`
 
