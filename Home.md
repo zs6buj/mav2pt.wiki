@@ -24,9 +24,9 @@
 
 *  Many medium and long range telemetry / command radio systems support Mavlink, but not *Passthru* (as at July 2019)
 
-*   *Mav2Passthru* firmware running in a micro-controller converts Mavlink (1 & 2) telemetry to *Passthru* telemetry 
+*   *Mav2PT* firmware running in a micro-controller converts Mavlink (1 & 2) telemetry to *Passthru* telemetry 
 
-*   *Mav2Passthru* can be configured to run in one of three modes:
+*   *Mav2PT* can be configured to run in one of three modes:
 ### Ground Mode
 
 In ground mode, the *Mav2Passthru* protocol translator is usually co-located with a long-range XJT radio long-range module in the back bay of the Taranis/Horus. It accepts Mavlink telemetry from the XJT module, translates it into *Passthru* protocol telemetry, and feeds that into the S.Port of the Taranis/Horus. Since there is no FrSky receiver to provide sensor polling, a routine in the firmware emulates FrSky receiver sensor polling. 
