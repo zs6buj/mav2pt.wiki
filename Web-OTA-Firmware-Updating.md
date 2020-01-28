@@ -7,3 +7,7 @@ Once the ESP is up and running, either in STA mode, or AP mode, simply browse to
 `http://192.168.x.x`
 
 The host IP is displayed on the OLED and the monitor log.
+
+![]([img]https://i.imgur.com/IwSqckw.png[/img])
+
+You will be presented with a login screen. Enter the username "Admin", and password "mav2pt"
