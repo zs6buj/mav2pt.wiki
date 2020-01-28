@@ -8,6 +8,27 @@ Once the ESP is up and running, either in STA mode, or AP mode, simply browse to
 
 The host IP is displayed on the OLED and the monitor log.
 
-![]([img]https://i.imgur.com/IwSqckw.png[/img])
+You will be presented with a login screen. 
 
-You will be presented with a login screen. Enter the username "Admin", and password "mav2pt"
+![](https://i.imgur.com/IwSqckw.png)
+
+Enter the username "admin", and password "mav2pt". The password may be changed here in the code:
+
+`char *otaPw                 = "mav2pt";  // OTA password - change me!`
+
+
+If your credentials are entered correctly, the updater screen appears
+
+![](https://i.imgur.com/6FrrNWl.jpg)
+
+Now browse to the binary you wish to flash, 
+
+![](https://i.imgur.com/DgqC518.jpg)
+
+and click Update
+
+![](https://i.imgur.com/1hefZ5T.jpg)
+
+Upon reaching 100%, the host ESP will reboot and run the new firmware.
+
+
