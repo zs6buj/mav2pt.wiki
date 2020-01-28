@@ -30,6 +30,10 @@ External QSPI flash: up to 16 MiB is supported (512 KiB to 4 MiB typically inclu
 
 UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
 
+Typical build summary after flashing _Mav2Passthru_ 
+
+`Sketch uses 359144 bytes (34%) of program storage space. Maximum is 1044464 bytes.`
+`Global variables use 46228 bytes (56%) of dynamic memory, leaving 35692 bytes for local variables. Maximum is 81920 bytes.`
 ### Teensy 3.2
 Processor:
 * CPU: Single ARM®Cortex®-M4 microprocessor, operating at 72 MHz, over-clockable to 96 MHz
