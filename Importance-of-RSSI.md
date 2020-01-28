@@ -10,16 +10,14 @@ Mav2Passthru supports three popular methods of determining RSSI
 3.  SiK telemetry modems, and long-range systems like RFD900x that use the SiK firmware, inject a special RSSI record into 
    the Mavlink telemetry carried by the system.
 
-Before compiling and flashing Mav2Passthru, select the RSSI source by un-commenting the applicable line of code
+From v2.43 RSSI is selected automatically _**if it is available in the telemetry**_. If no valid RSSI record is received you will get the "Telemetry Lost" announcement on your transmitter.
 
-`//#define RSSI_Source         0         // default FrSky receiver or ULRS (firmware emulates embedded rssi)
+For debugging purposes, you may choose to un-comment
 
-`//#define RSSI_Source         1         // Designated RC PWM channel - QLRS, Dragonlink ....
+[code]//#define RSSI_Override            // Dummy RSSI - fixed at **70%**   [/code]
 
-`#define RSSI_Source         2         // frame #109 injected by SiK radio firmware into Mavlink stream - `
-
-`//#define RSSI_Source         3         // Dummy RSSI - fixed at 70% - use for debugging only`
-
+From v2.51 Hasi123 included a patch to force a default rssi of **69%** for SiK radios, like RFD900x. This was because no RSSI telemetry message (#109) was being sent until Mission Planner connected. 
+ 
 Note that in Relay_Mode, two RSSI instances are reported:
 1. The RSSI of the received signal at the aircraft - instance 28
 2. The RSSI of the Taranis/Horus signal received at the relaying FrSky receiver (say XSR) - instance 25
