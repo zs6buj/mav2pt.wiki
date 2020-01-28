@@ -12,9 +12,9 @@ Mav2Passthru supports three popular methods of determining RSSI
 
 From v2.43 RSSI is selected automatically _**if it is available in the telemetry**_. If no valid RSSI record is received you will get the "Telemetry Lost" announcement on your transmitter.
 
-For debugging purposes, you may choose to un-comment
+For debugging purposes, you may choose to un-comment the line below to force a regular RSSI frame to be sent
 
-[code]//#define RSSI_Override            // Dummy RSSI - fixed at **70%**   [/code]
+`//#define RSSI_Override            // Dummy RSSI - fixed at **70%**  `
 
 From v2.51 Hasi123 included a patch to force a default rssi of **69%** for SiK radios, like RFD900x. This was because no RSSI telemetry message (#109) was being sent until Mission Planner connected. 
  
