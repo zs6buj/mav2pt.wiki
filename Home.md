@@ -43,10 +43,12 @@ This hybrid mode is useful where an air-side LRS tranceiver (trx) (like the Drag
 The *Mav2Passthru* firmware is configurable to run on three broad platforms:
 
 1. **ESP32 Dev board and other variants.**
-   This is the most powerful platform, with snappy performance and rich features including an OLED display, WiFi and Bluetooth I/O and SD card support. It is slightly more costly, and physically larger. Includes S.PORT inversion, but still requires an external converter to single-wire for S.Port compatibility.
-2. **Teensy 3.1 or 3.2.**
+   This is the most powerful platform, with snappy performance and rich features including an OLED display, WiFi and Bluetooth I/O and SD card support. It is slightly more costly, and physically larger. Includes S.PORT inversion, but still requires an external converter to single-wire for S.Port compatibility. OTA firmware update is supported. 
+2. **ESP8266 NodeMCU ESP 12F
+   These boards support WiFi, but not Bluetooth, and only have one usable UART. (At a push, second UART is available with TX out only, for debugging). Nevertheless, they perform more than adequately using SoftwareSerial, with the added advantage that single wire inverted S.Port is supported, so no external converter is required. This firmware has been successfully flashed onto the RFD900x/TXMOD. OTA firmware update is supported. 
+3. **Teensy 3.1 or 3.2.**
    Fairly snappy performance in a very compact board. Less affordable that the STMF103C boards. Includes S.PORT inversion and single-wire S.Port conversion.
-2. **STM32F103C variants** like Blue Pill and Maple Mini.
+4. **STM32F103C variants** like Blue Pill and Maple Mini.
    Acceptable performance and affordable, in a slightly larger format. Requires a bi-directional inverter/single-wire converter for S.Port compatibility.
  
 NOTE: 16 bit AVR boards like the Mini Pro, and even the ATmega boards are not recommended for this application.
