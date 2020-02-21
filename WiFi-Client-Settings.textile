@@ -7,7 +7,7 @@ Alternatively, un-comment this line in the config.h tab:
 
 #define Start_WiFi         // Start WiFi at startup, override startWiFi Pin</code></pre>
 
-**From v2.41 Mav2PT will connect automatically to Mission Planner or QGroundcontrol if the STA / UDP options are selected**
+**From v2.41 MavToPass will connect automatically to Mission Planner or QGroundcontrol if the STA / UDP options are selected**
 
 
 The WiFi functionality in the Mav2PassThru converter supports both TCP/IP and UDP protocols, and two modes of connection, namely Access Point (AP) or Station (STA). These bi-directional connections are possible at both ends of the converter, the front-end from the flight-controller, or the back-end to the GCS.
