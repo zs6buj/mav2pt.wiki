@@ -5,8 +5,7 @@ This quick tutorial will cover how to build, upload and wire MavlinkToPassthru o
 2. Clone the git repo: `git clone https://github.com/zs6buj/MavlinkToPassthru`
 3. Open VS Code, and from the left column select the Platform IO one and press Open
 4. Select import Arduino project and navigate to the PlatformIO folder inside the MavlinkToPassthru folder selecting the version you want to compile. Selected as board a Generic ESP8266 ESP-01 and press import.
-5. On the left side of the window you should see the files tree, navigate to lib and delete `Update - remove for esp8266 on PIO` and `My_Patched_ESP32_SD_Library - remove for esp8266 on PIO` folders.
-6. Navigate to `platformio.ini ` delete everything and add:
+5. Navigate to `platformio.ini ` delete everything and add:
 
 ```
 [env:esp01_1m] ; Generic ESP8266
