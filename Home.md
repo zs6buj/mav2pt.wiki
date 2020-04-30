@@ -70,10 +70,10 @@ The application was written in the hope that it will be useful, but it comes wit
     Acknowledgements and thanks to Craft and Theory (http://www.craftandtheoryllc.com/) for
     the Mavlink / Frsky Passthru protocol
 
-    Thank you to yaapu for advice, code and testing, and his excellent LUA script
+    Special thanks to yaapu for advice, code and testing, and his excellent LUA script
 
-    Thank you athertop for advice and testing
+    Sincere thanks to athertop for all the time, advice and support
     
-    Thank you florent for advice on working with FlightDeck
+    Thank you florent for your kind advice on working with FlightDeck
 
- 
+    Many thanks to all the others for your feedback, advice and encouragement.
