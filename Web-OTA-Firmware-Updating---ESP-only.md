@@ -8,6 +8,7 @@ because the settings in EEPROM will prevail. If these settings are corrupted and
 un-comment this macro, compile and reflash:
 
 #define Reset_Web_Defaults            // Reset settings in eeprom. Do this if eeprom settings are corrupt.
+Do this one time, comment out again, and reflash or the #define defaults will continue to prevail !!
 
 Once the ESP is up and running, either in STA mode, or AP mode, simply browse to the IP like this
 
