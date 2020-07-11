@@ -50,6 +50,6 @@ If you selected the Settings radio button, the settings screen appears:
 
 Edit the settings according to your requirements, and click Save & Reboot
 
-The new settings are save into non-volatile memory. These settings prevail over default macro (#define)
-compile-time settings. They may be rest by activating #define Reset_Web_Defaults (do this one time, and 
-then deactivate this macro)
+The new settings are saved into non-volatile memory. These settings prevail over default macro (#define)
+compile-time settings. They may be reset by activating #define Reset_Web_Defaults at compile time.
+(do this one time, and then deactivate this macro)
