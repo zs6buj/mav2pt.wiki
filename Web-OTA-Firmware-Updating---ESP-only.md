@@ -18,16 +18,19 @@ The host IP is displayed on the OLED and the monitor log.
 
 You will be presented with a login screen. 
 
-![](https://i.imgur.com/IwSqckw.png)
 
-Enter the username "admin", and password "changeme!". The password may be changed here in the code:
+![](https://i.imgur.com/x4VvU1o.png)
+
+Choose Settings or Update Firmware and enter the username "admin", and password "changeme!". The password may be changed here in the code:
 
 `char *otaPw                 = "changeme!";  // OTA password - change me!`
 
 
-If your credentials are entered correctly, the updater screen appears
+## Update Firmware
 
-![](https://i.imgur.com/6FrrNWl.jpg)
+If your credentials are entered correctly, and you selected the Update Firmware radio button, the updater screen appears
+
+![](https://i.imgur.com/msj0o8Y.png)
 
 Now browse to the binary you wish to flash, 
 
@@ -39,4 +42,14 @@ and click Update
 
 Upon reaching 100%, the host ESP will reboot and run the new firmware.
 
+## Settings
 
+If you selected the Settings radio button, the settings screen appears:
+
+![](https://i.imgur.com/F6rKsjx.png)
+
+Edit the settings according to your requirements, and click Save & Reboot
+
+The new settings are save into non-volatile memory. These settings prevail over default macro (#define)
+compile-time settings. They may be rest by activating #define Reset_Web_Defaults (do this one time, and 
+then deactivate this macro)
