@@ -52,4 +52,4 @@ Edit the settings according to your requirements, and click Save & Reboot
 
 The new settings are saved into non-volatile memory. These settings prevail over default macro (#define)
 compile-time settings. They may be reset by activating #define Reset_Web_Defaults at compile time.
-(do this one time, and then deactivate this macro)
+(Do this one time, and then deactivate this macro)
