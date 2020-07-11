@@ -46,7 +46,7 @@ Upon reaching 100%, the host ESP will reboot and run the new firmware.
 
 If you selected the Settings radio button, the settings screen appears:
 
-![](https://i.imgur.com/F6rKsjx.png)
+![](https://i.imgur.com/9P0G1Ji.png)
 
 Edit the settings according to your requirements, and click Save & Reboot
 
