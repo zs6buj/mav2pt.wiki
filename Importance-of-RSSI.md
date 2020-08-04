@@ -16,9 +16,9 @@ From v2.43 RSSI is selected automatically _**if it is available in the telemetry
 
 For debugging purposes, you may choose to un-comment the line below to force a regular RSSI frame to be sent
 
-`//#define RSSI_Override            // Dummy RSSI - fixed at **70%**  `
+`//#define RSSI_Override     70          // Dummy RSSI - fixed at [argument]  `
 
-From v2.51 Hasi123 included a patch to force a default rssi of **69%** for SiK radios, like RFD900x. This was because no RSSI telemetry message (#109) was being sent until Mission Planner connected. 
+From v2.51 Hasi123 included a patch to force a default rssi of **69%** if no rssi telemetry received. This is especially for SiK radios, like RFD900x because no RSSI telemetry message (#109) was being sent until Mission Planner connected. 
  
 Note that in Relay_Mode, two RSSI instances are reported:
 1. The RSSI of the received signal at the aircraft - instance 28
