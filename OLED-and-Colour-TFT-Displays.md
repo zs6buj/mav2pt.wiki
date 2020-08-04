@@ -8,7 +8,7 @@ From v2.61.4, **up/down scrolling** of the display is available. The ESP32s use 
 
 **Still To Do:** I'm sure someone with the right skills could fairly quickly create an alternative full colour screen showing real-time critical flight information  :)
 
-Heltec WiFi Kit 32
+Heltec WiFi Kit 32 OLED 0.96 Inch Mono or Dual Colour
 
 ![](https://i.imgur.com/n0nZ8Ed.jpg)
 
