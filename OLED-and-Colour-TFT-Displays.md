@@ -12,7 +12,7 @@ Heltec WiFi Kit 32 OLED 0.96 Inch Mono or Dual Colour
 
 ![](https://i.imgur.com/n0nZ8Ed.jpg)
 
-LILYGO®_TTGO T-Display ESP32_WROOM_32D_Colour 1.14 Inch LCD
+LILYGO®_TTGO T-Display ESP32 Full Colour 1.14 Inch LCD
 
 ![](https://i.imgur.com/DtVyL8q.jpg)
 
