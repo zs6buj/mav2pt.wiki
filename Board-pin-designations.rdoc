@@ -14,27 +14,3 @@
     8) Vcc 3.3V !
     9) GND
 
-   Connections to Blue Pill STM32F103C  are:
-   
-    0) USB/TTL     UART0   -->tx1 Pin A9   Flashing and serial monitor for debug
-    0) USB/TTL     UART0   -->rx1 Pin A10 
-    
-    1) SPort S     UART1   -->tx2 Pin A2   Serial1 to inverter, convert to single wire then to S.Port
-    2) SPort S     UART1   <--rx2 Pin A3   Serial1 To inverter, convert to single wire then to S.Port
-    3) Mavlink_In  UART2   <--rx3 Pin B11  Serial2 Mavlink source to STM32 - FC_Mav_rxPin 
-    4) Mavlink_In  UART2   -->tx3 Pin B10  Serial2 Mavlink source STM32 
-    5) MavStatusLed               Pin C13  BoardLed
-    6) BufStatusLed               Pin C14     
-    7) Vcc 3.3V !
-    8) GND
-
-   Connections to Maple Mini STM32F103C are:
-    0) USB                          Flashing and serial monitor for debug
-    1) SPort S     -->tx1 Pin A10   Serial1 to inverter, convert to single wire then to S.Port
-    2) SPort S     <--rx1 Pin A9    Serial1 To inverter, convert to single wire then to S.Port
-    3) Mavlink_In  <--rx2 Pin A3    8  Serial2 Mavlink source to STM32 - FC_Mav_rxPin  
-    4) Mavlink_In  -->tx2 Pin A2       Serial2 Mavlink from STM32 
-    5) MavStatusLed       Pin B1    33     
-    6) BufStatusLed       Pin       34 
-    7) Vcc 3.3V !
-    8) GND  
