@@ -25,7 +25,7 @@ Note that in Relay_Mode, two RSSI instances are reported:
 2. The RSSI of the Taranis/Horus signal received at the relaying FrSky receiver (say XSR) - instance 25
 
 Normally you would want 1. above to be reported on your transmitter screen, and not be particularly interested in 2.
-Delete all sensors on your Taranis/Horus, then discover new sensors. Be sure to un-tick "Ignore Instances". Two instances, as per 1. and 2. should be discovered for RSSI. Use OpenTX to delete instance 25.
+Delete all sensors on your Taranis/Horus, then discover new sensors. Be sure to un-tick "Ignore Instances". Two instances, as per 1. and 2. should be discovered for RSSI. Use OpenTX to delete instance 25, and change "Source" in the RSSI sub-section from "(default)" to "RSSI External" 
 
 Finally, **be sure to define the RSSI parameters in Ardupilot** (via Mission Planner) correctly.
 1. Connect the Mission Planner
