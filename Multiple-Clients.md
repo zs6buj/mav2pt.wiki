@@ -12,7 +12,7 @@ The MavToPass translator is essentially a server. When the TCP protocol is selec
 
 **Flight Controller Side:**
 
-With TCP/IP, a single local client session is initiated on MavToPass when Flight Controller side WiFi is selected. More than one FC side WiFi session is never needed because we only ever expect one source of Mavlink telemetry for translation.
+With TCP/IP, a single local client outgoing session is initiated on MavToPass when Flight Controller side WiFi is selected. More than one FC side WiFi session is never needed because we only ever expect one source of Mavlink telemetry for translation.
 
 **User Datagram Protocol (UDP)**
 
