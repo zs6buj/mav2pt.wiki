@@ -16,7 +16,7 @@ With TCP/IP, a single local client outgoing session is initiated on MavToPass wh
 
 **User Datagram Protocol (UDP)**
 
-UDP is often termed a "fire and forget" protocol. Client sessions are informal. UDP is set to broadcast on the /24 segment of the nominated IP address. For example, 192.168.4./24, or all 255 IPs of the /24 segment. AP mode will issue IPs in that segment upon physical connection, and all connected devices will receive traffic. Similarly, in STA mode, all IPs in the /24 segment will receive traffic. Return traffic will be routed to back to the host IP. So, in effect, multiple clients are being serviced.
+UDP is often termed a "fire and forget" protocol. Client sessions are informal. UDP is set to broadcast on the /24 segment of the nominated IP address. For example, 192.168.4./24, or all 255 IPs of the /24 segment. AP mode will issue IPs in that segment upon physical connection, and all connected devices will receive traffic. Similarly, in STA mode, all IPs in the /24 segment will receive traffic. Return traffic will be routed back to the host IP. So, in effect, multiple clients are being serviced.
 
 Similarly, in UDP, a single local connection is initiated on the Flight Controller side when selected.
 
