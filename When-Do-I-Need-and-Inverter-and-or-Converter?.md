@@ -1,5 +1,14 @@
-#### News Flash:
+#### Inverter-converter:
  I recently found [this](https://www.banggood.com/FrSky-Yaapu-Telemetry-Converter-Cable-Pixhawk-to-Horus-X10S-X12S-Taranis-X9DP-QX7X7S-Smart-Port-Receiver-X8R-X4R-XSR-RS8R-p-1535564.html?rmmds=buy&cur_warehouse=CN) simple converter cable for sale on the web for about $9. It is small and neat, with flexible silicon insulated cables and works well for me.
+
+
+#### Simple 2 wire to 1 wire **diode hack** (non-inverting):
+
+I used a high-speed shottky diode 1n5771, but almost any high-speed signal diode will work. Available [here](https://www.kitsandparts.com/diodes.php)  10 for 2$
+
+Shown on the Heltec WiFi Kit 32 board  - F.Port / S.Port **Pin 13 = RX** and **pin 14 = TX**
+
+![](https://i.imgur.com/zwb9bU3.jpg)
 
 --------------------------------------------------------------------------------------------------------------------
 When the **_Mav2PT_** protocol translator talks to FrSky equipment it requires signal inversion, and sometimes it requires bi-directional _two-wire to single-wire_ conversion. Yes, connecting the **_Mav2PT_** to a FrSky receiver or Taranis/Horus can be a little tricky! In summary, it works like this:
