@@ -1,7 +1,7 @@
 
 ***
 
-#   Welcome to the *MavToPass* (*Mavlink2Passthru* ) wiki
+#   Welcome to the *MavToPass* wiki
 
 ***
 
