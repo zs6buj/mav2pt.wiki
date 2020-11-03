@@ -10,7 +10,7 @@ From V2.63.2 Mav2PT supports a **flight information page**, as well as the usual
 
 Flight Information Page
 
-![](https://i.imgur.com/cLcPTGk.jpg)
+![](https://i.imgur.com/JMal0Z1.jpg)
 
 Heltec WiFi Kit 32 OLED 0.96 Inch Mono or Dual Colour
 
