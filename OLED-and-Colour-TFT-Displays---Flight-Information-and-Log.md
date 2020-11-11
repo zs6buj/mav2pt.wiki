@@ -6,7 +6,7 @@ Using the Adafruit_SSD1306 library, *MAV2Passthru* displays general status infor
 
 From v2.61.4, **up/down scrolling** of the display is available. The ESP32s use touch pins, while the ESP8266s must use conventional digital pins if they are available.
 
-From V2.63.2 Mav2PT supports a **flight information page**, as well as the usual **log display**. A designated touch pin or digital pin will toggle the display between the two types of pages. The info page code may be found around line 1030 in the Utilities tab if you would like to customise.
+From V2.63.2 Mav2PT supports a **flight information page**, as well as the usual **log display**. A designated touch pin or digital pin will toggle the display between the two types of pages, or 30 seconds after the most recent log  message the flight info page will display, until another touch of the toggle button. The info page code may be found around line 1110 in the Utilities tab if you would like to customise.
 
 Flight Information Page
 
