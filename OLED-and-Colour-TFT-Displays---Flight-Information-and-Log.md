@@ -24,4 +24,4 @@ From V2.63.5 Mav2PT supports the ILI9341 2.8" 320 x 240 colour display, and a ba
 
 ![](https://i.imgur.com/Y74a1Tj.jpg)
 
-![](https://i.imgur.com/dSa9UXl.jpg)
+![](https://i.imgur.com/mky3jl2.jpg)
