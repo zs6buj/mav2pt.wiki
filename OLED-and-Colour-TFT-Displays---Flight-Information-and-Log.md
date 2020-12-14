@@ -1,4 +1,4 @@
-*MAV2Passthru* (Mav2PT) supports several display types:
+*MAV2Passthru* (Mav2PT) supports several display types on ESP boards, and from V2.63.8 on the Teensy 3.x:
 * SSD1306 0.96" 128 x 64 OLED display module [click here](https://www.banggood.com/0_96-Inch-4Pin-White-IIC-I2C-OLED-Display-Module-12864-LED-For-Arduino-p-958196.html?rmmds=myorder&cur_warehouse=CN)
 * TTGO T-Display ST7789  1.14" 240x240 colour LCD display [click here](https://www.banggood.com/LILYGO-TTGO-T-Display-ESP32-CP2104-WiFi-bluetooth-Module-1_14-Inch-LCD-Development-Board-p-1522925.html?rmmds=search&cur_warehouse=CN)
 * TTGO_T2 SSD1331 0.95" 96 x 96 TFT display [click here](https://www.banggood.com/LILYGO-TTGO-T2-ESP32-0_95-OLED-SD-Card-WiFi-bluetooth-Module-Development-Board-p-1270477.html?akmClientCountry=America&&cur_warehouse=CN&utm_source=google&utm_medium=cpc_ods&utm_campaign=arvin-led-sds-view-blf-content&utm_content=arvin&gclid=CjwKCAiAt9z-BRBCEiwA_bWv-HxmLDClRl4dNVNIgoW27N2NwVGfDxI4H7r6jwSMVfpVgdgOG4j-VhoCuskQAvD_BwE)
