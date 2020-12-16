@@ -4,7 +4,7 @@
 
 #### Simple 2 wire to 1 wire **diode hack for F.Port** (normal, non-inverted signal - idle high):
 
-I used a high-speed shottky diode 1n5771, but almost any high-speed signal diode will work. Available [here](https://www.kitsandparts.com/diodes.php)  10 for 2$.
+I use a high-speed shottky diode 1n5711, but almost any high-speed signal diode will work. Available [here](https://www.kitsandparts.com/diodes.php)  10 for 2$.
 
 For a typical old-style INVERTED S.Port, the diode would be the other way round.
 
