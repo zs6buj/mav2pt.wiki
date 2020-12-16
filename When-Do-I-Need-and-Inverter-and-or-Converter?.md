@@ -2,9 +2,11 @@
  I recently found [this](https://www.banggood.com/FrSky-Yaapu-Telemetry-Converter-Cable-Pixhawk-to-Horus-X10S-X12S-Taranis-X9DP-QX7X7S-Smart-Port-Receiver-X8R-X4R-XSR-RS8R-p-1535564.html?rmmds=buy&cur_warehouse=CN) simple converter cable for sale on the web for about $9. It is small and neat, with flexible silicon insulated cables and works well for me.
 
 
-#### Simple 2 wire to 1 wire **diode hack for F.Port** (non-inverted signal):
+#### Simple 2 wire to 1 wire **diode hack for F.Port** (normal, non-inverted signal - idle high):
 
-I used a high-speed shottky diode 1n5771, but almost any high-speed signal diode will work. Available [here](https://www.kitsandparts.com/diodes.php)  10 for 2$
+I used a high-speed shottky diode 1n5771, but almost any high-speed signal diode will work. Available [here](https://www.kitsandparts.com/diodes.php)  10 for 2$.
+
+For a typical old-style INVERTED S.Port, the diode would be the other way round.
 
 Shown on the Heltec WiFi Kit 32 board  - F.Port  **Pin 13 = RX** and **pin 14 = TX**
 
