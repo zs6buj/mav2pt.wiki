@@ -18,5 +18,9 @@ With TCP/IP, a single local client outgoing session is initiated on MavToPass wh
 
 UDP is often termed a "fire and forget" protocol. Client sessions are informal. UDP is set to broadcast on the /24 segment of the nominated IP address. For example, 192.168.4./24, or all 255 IPs of the /24 segment. AP mode will issue IPs in that segment upon physical connection, and all connected devices will receive traffic. Similarly, in STA mode, all IPs in the /24 segment will receive traffic. Return traffic will be routed back to the host IP. So, in effect, multiple clients are being serviced.
 
+If broadcast is not selected in config.h, every IP reply from the initial broadcast is entered into a table of unique client IPs, and from then on only those clients are targeted.
+
+NOTE: It may be necessary to create in inbound UDP rule on your PC firewall.
+
 Similarly, in UDP, a single local connection is initiated on the Flight Controller side when selected.
 
