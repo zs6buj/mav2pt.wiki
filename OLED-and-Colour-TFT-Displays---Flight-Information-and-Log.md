@@ -14,7 +14,7 @@ The default pin setups for the respective board variants in Mav2PT have all been
 
 From v2.61.4, **up/down scrolling** of the display is available. The ESP32s use touch pins, while the ESP8266 and Teensy must use conventional digital pins if they are available.
 
-From V2.63.2 Mav2PT supports a **flight information page/HUD**, as well as the usual **log display**. A designated touch pin or digital pin will toggle the display between the two types of pages, or 15 seconds after the most recent log message the flight info page will display. The page-up or page-down buttons will also cause the log to display. The info page / hud code may be found around line 1070 in the Utilities tab if you would like to customise it.
+From V2.63.2 Mav2PT supports a **flight information page/HUD**, as well as the usual **log display**. A designated touch pin or digital pin will toggle the display between the two types of pages, or 15 seconds after the most recent log message the flight info page will display. The page-up or page-down buttons will also cause the log to display. The info page / hud code may be found around line 1869 in the Utilities tab if you would like to customise it.
 
 Flight Information Page
 
@@ -29,6 +29,8 @@ LILYGO®_TTGO T-Display ESP32 Full Colour 1.14 Inch LCD
 ![](https://i.imgur.com/DtVyL8q.jpg)
 
 From V2.63.5 Mav2PT supports the ILI9341 2.8" 320 x 240 colour display, and a basic HUD for flight information.
+
+![](https://i.imgur.com/FBhTZ5T.jpg)
 
 ![](https://i.imgur.com/Y74a1Tj.jpg)
 
