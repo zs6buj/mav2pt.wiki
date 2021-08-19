@@ -6,6 +6,8 @@ Board variants with **WiFi capability**, like those with ESP32 or ESP8266 MCUs, 
 
 A **web enabled board with previously stored settings** can **reset the NVM to match the config.h** settings **by holding the pin designated resetEepromPin HIGH for 10 seconds**. After boot and during normal operation of the board, simply touch a wire jumper from the designated pin onto the 3.3v pin and watch the serial monitor log, or display log, for a confirmation message. You may want to use a 5k - 10k series resistor for safety reasons, but it is not strictly necessary if you are careful. The resetEepromPin is defined for your board variant in config.h. (Do not jumper the resetEepromPin permanently high, or the NVM will be reset every 10 seconds).
 
+**A NVM setting refresh may be necessary after a major firmware upgrade, where settings have been added or removed**.
+
 An alternative, but somewhat tedious alternative, is to temporarily enable the following setting, near the top of config.h:
 
 #define Reset_EEPROM   // Reset EEPROM settings to config.h 
