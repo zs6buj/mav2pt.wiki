@@ -8,7 +8,7 @@ A **web enabled board with previously stored settings** can **reset the NVM to m
 
 **A NVM setting refresh may be necessary after a major firmware upgrade, where settings have been added or removed**.
 
-An alternative, but somewhat tedious alternative, is to temporarily enable the following setting, near the top of config.h:
+Another, but somewhat tedious alternative, is to temporarily enable the following setting, near the top of config.h:
 
 #define Reset_EEPROM   // Reset EEPROM settings to config.h 
 
